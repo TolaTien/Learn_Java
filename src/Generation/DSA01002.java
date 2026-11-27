@@ -1,7 +1,7 @@
 package Generation;
 
 import java.util.Scanner;
-
+//TẬP CON KẾ TIẾP
 public class DSA01002 {
     static boolean next(int[] a, int n, int k){
         int i = k -1;

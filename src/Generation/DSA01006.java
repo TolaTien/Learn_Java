@@ -3,7 +3,7 @@ package Generation;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
-
+// HOÁN VỊ NGƯỢC
 public class DSA01006 {
     static boolean next_permuation(int[] a) {
         int i = a.length - 2;

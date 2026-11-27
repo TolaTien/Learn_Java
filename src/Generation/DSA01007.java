@@ -1,7 +1,7 @@
 package Generation;
 
 import java.util.Scanner;
-
+//XÂU AB CÓ ĐỘ DÀI N
 public class DSA01007 {
     static  int n;
     static char[] x;

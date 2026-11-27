@@ -2,7 +2,7 @@ package Generation;
 
 import java.util.Arrays;
 import java.util.Scanner;
-
+// XÂU NHỊ PHÂN KẾ TIẾP
 public class DSA01001 {
         static int[] revert(String s){
             int[] a  = new int[s.length()];

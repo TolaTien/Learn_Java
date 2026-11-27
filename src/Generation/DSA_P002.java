@@ -1,7 +1,7 @@
 package Generation;
 
 import java.util.Scanner;
-
+//LIỆT KÊ HOÁN VỊ - 1
 public class DSA_P002 {
     static boolean next_permutation(int[] a) {
         int i = a.length - 2;

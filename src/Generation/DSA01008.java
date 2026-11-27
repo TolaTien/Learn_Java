@@ -1,7 +1,7 @@
 package Generation;
 
 import java.util.Scanner;
-
+//XÂU NHỊ PHÂN CÓ K BIT 1
 public class DSA01008 {
     static boolean next(int[] a){
         int i = a.length - 1;

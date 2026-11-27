@@ -1,7 +1,7 @@
 package Generation;
 
 import java.util.Scanner;
-
+//Tổng dãy con = K
 public class CTDL_002 {
     static int N,K;
     static int[] n;

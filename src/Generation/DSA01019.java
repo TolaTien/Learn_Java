@@ -1,7 +1,7 @@
 package Generation;
 
 import java.util.Scanner;
-
+//HAHAHA
 public class DSA01019 {
     static int N;
     static char[] a;

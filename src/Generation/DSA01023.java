@@ -2,7 +2,7 @@ package Generation;
 
 import java.util.Arrays;
 import java.util.Scanner;
-
+//SỐ THỨ TỰ TỔ HỢP
 public class DSA01023 {
     static boolean next(int[] a, int n, int k){
         int i = k - 1;

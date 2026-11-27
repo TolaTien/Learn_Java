@@ -1,7 +1,7 @@
 package Generation;
 
 import java.util.Scanner;
-
+//SINH TỔ HỢP
 public class DSA01004 {
     static void result(int[] a) {
         String s = "";

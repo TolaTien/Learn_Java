@@ -1,7 +1,7 @@
 package Generation;
 
 import java.util.Scanner;
-
+//HOÁN VỊ KẾ TIẾP
 public class DSA01003 {
     static boolean next(int[] a){
         int i = a.length - 2;

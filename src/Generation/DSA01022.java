@@ -2,7 +2,7 @@ package Generation;
 
 import java.util.Arrays;
 import java.util.Scanner;
-
+//SỐ THỨ TỰ HOÁN VỊ
 public class DSA01022 {
     static boolean next_permutation(int[] a) {
         int i = a.length - 2;

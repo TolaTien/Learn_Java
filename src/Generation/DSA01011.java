@@ -1,6 +1,7 @@
 package Generation;
 
 import java.util.Scanner;
+//HOÁN VỊ TIẾP THEO CỦA CHUỖI SỐ
 public class DSA01011 {
     static boolean nextPermutation(int[] a) {
         int i = a.length - 2;

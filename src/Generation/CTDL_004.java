@@ -1,7 +1,7 @@
 package Generation;
 
 import java.util.Scanner;
-
+//DÃY CON TĂNG DẦN BẬC K
 public class CTDL_004 {
     static int N, K;
     static int[] a, x;
